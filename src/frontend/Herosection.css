@@ -1,0 +1,76 @@
+/* HeroSection.css */
+.hero {
+  /* background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),url('./assests/video.mp4'); or any food image */
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+  padding: 0 20px;
+  text-align: center;
+  position: relative;
+   width: 100%;
+  height: 100vh;
+  overflow: hidden;
+
+}
+
+.hero h1 {
+  font-size: 2.5rem; /* relative to the rrot font size that is html tag ,,em means relative to the parent font size.  */     
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.order-button {
+  background-color: #ffbb33;
+  color: black;
+  padding: 12px 24px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;/* sets the ursor when the mouse is over an element */
+  border-radius: 25px;
+  transition: background-color 0.3s ease;
+}
+
+.order-button:hover {
+  background-color: #ffbb33;
+}
+.video{
+  
+   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.content{
+  position:absolute;
+  width:100%;
+  height:100%;
+  top:0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+
+}
+.overlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35); /* adjust 0.4 → 0.6 for darker */
+  z-index: 1;
+}
+

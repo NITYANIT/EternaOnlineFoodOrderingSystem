@@ -1,0 +1,39 @@
+/* Navbar.css */
+@import url('https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap');
+.navbar {
+  border-radius: 100px;
+  box-shadow: 0 10px 25px rgb(216, 139, 6);
+  background-color: #1e1e1e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+   padding: 16px 32px; 
+   margin: 0;
+  font-family: "Play", sans-serif;
+  
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px; /* sets the gaps between rows and columns */
+  margin: 0;
+ 
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #ffbb33;
+}

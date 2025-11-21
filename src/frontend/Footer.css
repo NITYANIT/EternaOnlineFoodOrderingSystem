@@ -1,0 +1,16 @@
+/* .copy{
+   background-color: black;
+} */
+.copy p{
+    /* background-color: black; */
+    color: rgba(171, 169, 169, 0.892);
+   margin: 0;
+   padding: 0;
+   height:7vh;
+    text-align:center;
+   font-family: 'Segoe UI', sans-serif;
+   font-size: medium;
+}
+.copy{
+   margin-bottom:0px  
+}

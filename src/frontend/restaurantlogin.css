@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+.login-container {
+  max-width: 400px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 8px;
+  /* box-shadow: 0 10px 25px rgb(216, 139, 6); */
+  font-family: sans-serif;
+  /* background-color:rgb(214, 212, 212) */
+  background-color:#eeeced
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background-image:url('/image1.jpg');
+  background-size: cover;
+  background-position: center;
+  
+}
+.restaurant-title {
+  text-align: center;
+  color: #6531d6;
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-family: "Dancing Script", cursive;
+  
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  margin: 10px 0 5px;
+  color: #020101;
+}
+
+.login-form input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #020101;
+  border-radius: 50px;
+}
+
+.login-form button {
+  padding: 10px;
+  background-color: #48dc68;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background-color: #2d7bc0;
+} 
+h2{
+  color:#020101;
+  font-family:Arial, Helvetica, sans-serif;
+}
